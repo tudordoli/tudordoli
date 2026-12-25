@@ -1,28 +1,20 @@
-<div align="center">
-  <img src="assets/header.svg" width="800" alt="Tudor-Andrei Dolineaschi | Economics and Computer Science at Bocconi | Quant trading, research and machine learning" />
-  <img src="assets/about.svg" width="800" alt="Incoming Data Science Intern at Revolut Dubai; selected for Bending Spoons First Ascent 2027 in South Africa; researching prediction-market hedging" />
-</div>
+<p align="center">
+  <img src="assets/profile.svg" width="800" alt="Tudor-Andrei Dolineaschi. Economics and Computer Science at Bocconi, Milan. Incoming Data Science Intern at Revolut Dubai, summer 2027. Selected for Bending Spoons First Ascent 2027 in South Africa. Researching prediction markets as event-risk hedges for equities." />
+</p>
 
-### `~/projects`
+<p align="center">
+  <img src="assets/projects.svg" width="800" alt="Selected projects: Jump Probability Bot, IMC Prosperity 4, BAINSA EMG Prosthetic Arm, Word2Vec from Scratch and Pet Adoption Prediction. Open each repository using the links below." />
+</p>
 
-| Repository | What I worked on |
-| :--- | :--- |
-| [Jump Probability Bot](https://github.com/tudordoli/probability-cup-engine) | Market-implied probabilities, Poisson models and Monte Carlo; **top 5%** with only 10 matches remaining, 155 settled forecasts. |
-| [IMC Prosperity 4](https://github.com/tudordoli/Gashoks-Bocconi-IMC-Prosperity-4) | Inventory-aware market making, order-book signals and options pricing; **238th / 18,803 teams**, 3rd in Italy. |
-| [EMG Classification](https://github.com/Hugo132645/emg_classification) | Classical ML pipeline for prosthetic arm control, signal processing and gesture classification. |
-| [Word2Vec from Scratch](https://github.com/tudordoli/word2vec) | Skip-gram, negative sampling and manual gradients in NumPy. |
-| [Pet Adoption Prediction](https://github.com/tudordoli/pet-adoption-prediction-ml) | Stanford Pre-Collegiate ML project; supervised classification and model evaluation. |
+<p align="center"><a href="https://github.com/tudordoli/probability-cup-engine"><img src="assets/repo-jump.svg" width="156" height="34" alt="Open Jump Probability Bot repository" /></a><a href="https://github.com/tudordoli/Gashoks-Bocconi-IMC-Prosperity-4"><img src="assets/repo-imc.svg" width="156" height="34" alt="Open IMC Prosperity 4 repository" /></a><a href="https://github.com/Hugo132645/emg_classification"><img src="assets/repo-emg.svg" width="156" height="34" alt="Open BAINSA EMG Prosthetic Arm repository" /></a><a href="https://github.com/tudordoli/word2vec"><img src="assets/repo-word2vec.svg" width="156" height="34" alt="Open Word2Vec from Scratch repository" /></a><a href="https://github.com/tudordoli/pet-adoption-prediction-ml"><img src="assets/repo-stanford.svg" width="156" height="34" alt="Open Pet Adoption Prediction repository" /></a></p>
 
-`Research in progress:` Prediction markets as event-risk hedges for equities.
+<p align="center">
+  <img src="assets/achievements-skills.svg" width="800" alt="Achievements: IMC Prosperity 4, 238th of 18,803 teams and third in Italy; SIG Prediction Cup, 27th of 2,000; ICPC 2025 and 2026, SWERC 2025; Codeforces Specialist. Skills: Python, C++, R, SQL, Git, NumPy, pandas, scikit-learn, SciPy and HPC." />
+</p>
 
-### `~/competitions`
-
-**SIG Prediction Cup:** 27th / 2,000 · **ICPC:** SWERC 2025 · **Codeforces:** Specialist
-
-<div align="center">
-  <img src="assets/skills.svg" width="800" alt="Python, C++, R, SQL, NumPy, pandas, scikit-learn and Git" />
-  <img src="assets/gh-stats.svg" width="800" alt="GitHub public activity and repository language statistics, updated daily" />
-  <img src="assets/footer.svg" width="800" alt="Thanks for visiting, Tudor-Andrei Dolineaschi" />
-
-  <a href="https://www.linkedin.com/in/tudor-andrei-dolineaschi-26877b382/">LinkedIn</a> · <a href="https://github.com/tudordoli">GitHub</a>
-</div>
+<p align="center">
+  <a href="https://www.linkedin.com/in/tudor-andrei-dolineaschi-26877b382/">LinkedIn</a> &nbsp;·&nbsp;
+  <a href="https://github.com/tudordoli">GitHub</a>
+  <br />
+  <sub>Terminal styling adapted from <a href="https://ryme.md">ryme.md</a>.</sub>
+</p>

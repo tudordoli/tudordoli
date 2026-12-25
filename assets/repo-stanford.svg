@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="156" height="34" viewBox="0 0 156 34" role="img" aria-labelledby="title">
+<title id="title">Open Pet Adoption Prediction repository</title>
+<style>
+text { font-family: ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', monospace; dominant-baseline: middle; }
+@keyframes blink { 0%, 48% { opacity: 1; } 49%, 100% { opacity: 0; } }
+@keyframes pulse { 0%, 100% { opacity: 0.4; } 50% { opacity: 1; } }
+.cursor { animation: blink 1.2s steps(1) infinite; }
+.status { animation: pulse 3.2s ease-in-out infinite; }
+@media (prefers-reduced-motion: reduce) { .cursor, .status { animation: none; opacity: 1; } }
+</style>
+<rect x="2.5" y="0.5" width="151" height="33" rx="6" fill="#0a0a0b" stroke="#24242c"/>
+<text x="78" y="17.5" font-size="11" fill="#4ade80" font-weight="400" text-anchor="middle" >Stanford ML</text>
+</svg>
