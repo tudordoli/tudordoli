@@ -1,0 +1,115 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="596" viewBox="0 0 800 596" font-size="14" role="img" aria-labelledby="projects-title projects-desc">
+<title id="projects-title">~ / projects</title>
+<desc id="projects-desc">Selected projects in forecasting, algorithmic trading, classical machine learning and NLP. Individual repository links are below the panel.</desc>
+<style>
+text { font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace; font-weight: 400; dominant-baseline: middle; }
+@keyframes blink { 0%,49% { opacity: 1 } 50%,100% { opacity: 0 } }
+.cursor { animation: blink 1s steps(1) infinite; }
+@keyframes ln0 { 0%,0% { opacity: 0 } 2%,100% { opacity: 1 } }
+.ln0 { animation: ln0 12s ease-in-out 1 forwards; }
+@keyframes ln1 { 0%,3% { opacity: 0 } 5%,100% { opacity: 1 } }
+.ln1 { animation: ln1 12s ease-in-out 1 forwards; }
+@keyframes ln2 { 0%,6% { opacity: 0 } 8%,100% { opacity: 1 } }
+.ln2 { animation: ln2 12s ease-in-out 1 forwards; }
+@keyframes ln3 { 0%,9% { opacity: 0 } 11%,100% { opacity: 1 } }
+.ln3 { animation: ln3 12s ease-in-out 1 forwards; }
+@keyframes ln4 { 0%,12% { opacity: 0 } 14%,100% { opacity: 1 } }
+.ln4 { animation: ln4 12s ease-in-out 1 forwards; }
+@keyframes ln5 { 0%,15% { opacity: 0 } 17%,100% { opacity: 1 } }
+.ln5 { animation: ln5 12s ease-in-out 1 forwards; }
+@keyframes ln6 { 0%,18% { opacity: 0 } 20%,100% { opacity: 1 } }
+.ln6 { animation: ln6 12s ease-in-out 1 forwards; }
+@keyframes ln7 { 0%,21% { opacity: 0 } 23%,100% { opacity: 1 } }
+.ln7 { animation: ln7 12s ease-in-out 1 forwards; }
+@keyframes ln8 { 0%,24% { opacity: 0 } 26%,100% { opacity: 1 } }
+.ln8 { animation: ln8 12s ease-in-out 1 forwards; }
+@keyframes ln9 { 0%,27% { opacity: 0 } 29%,100% { opacity: 1 } }
+.ln9 { animation: ln9 12s ease-in-out 1 forwards; }
+@keyframes ln10 { 0%,30% { opacity: 0 } 32%,100% { opacity: 1 } }
+.ln10 { animation: ln10 12s ease-in-out 1 forwards; }
+@keyframes ln11 { 0%,33% { opacity: 0 } 35%,100% { opacity: 1 } }
+.ln11 { animation: ln11 12s ease-in-out 1 forwards; }
+@keyframes ln12 { 0%,36% { opacity: 0 } 38%,100% { opacity: 1 } }
+.ln12 { animation: ln12 12s ease-in-out 1 forwards; }
+@keyframes ln13 { 0%,39% { opacity: 0 } 41%,100% { opacity: 1 } }
+.ln13 { animation: ln13 12s ease-in-out 1 forwards; }
+@keyframes ln14 { 0%,42% { opacity: 0 } 44%,100% { opacity: 1 } }
+.ln14 { animation: ln14 12s ease-in-out 1 forwards; }
+@keyframes ln15 { 0%,45% { opacity: 0 } 47%,100% { opacity: 1 } }
+.ln15 { animation: ln15 12s ease-in-out 1 forwards; }
+@keyframes ln16 { 0%,48% { opacity: 0 } 50%,100% { opacity: 1 } }
+.ln16 { animation: ln16 12s ease-in-out 1 forwards; }
+@keyframes ln17 { 0%,51% { opacity: 0 } 53%,100% { opacity: 1 } }
+.ln17 { animation: ln17 12s ease-in-out 1 forwards; }
+@keyframes ln18 { 0%,54% { opacity: 0 } 56%,100% { opacity: 1 } }
+.ln18 { animation: ln18 12s ease-in-out 1 forwards; }
+@keyframes ln19 { 0%,57% { opacity: 0 } 59%,100% { opacity: 1 } }
+.ln19 { animation: ln19 12s ease-in-out 1 forwards; }
+@keyframes ln20 { 0%,60% { opacity: 0 } 62%,100% { opacity: 1 } }
+.ln20 { animation: ln20 12s ease-in-out 1 forwards; }
+@keyframes ln21 { 0%,63% { opacity: 0 } 65%,100% { opacity: 1 } }
+.ln21 { animation: ln21 12s ease-in-out 1 forwards; }
+@keyframes ln22 { 0%,66% { opacity: 0 } 68%,100% { opacity: 1 } }
+.ln22 { animation: ln22 12s ease-in-out 1 forwards; }
+@keyframes ln23 { 0%,69% { opacity: 0 } 71%,100% { opacity: 1 } }
+.ln23 { animation: ln23 12s ease-in-out 1 forwards; }
+@keyframes ln24 { 0%,72% { opacity: 0 } 74%,100% { opacity: 1 } }
+.ln24 { animation: ln24 12s ease-in-out 1 forwards; }
+@keyframes ln25 { 0%,75% { opacity: 0 } 77%,100% { opacity: 1 } }
+.ln25 { animation: ln25 12s ease-in-out 1 forwards; }
+@keyframes ln26 { 0%,78% { opacity: 0 } 80%,100% { opacity: 1 } }
+.ln26 { animation: ln26 12s ease-in-out 1 forwards; }
+@keyframes ln27 { 0%,81% { opacity: 0 } 83%,100% { opacity: 1 } }
+.ln27 { animation: ln27 12s ease-in-out 1 forwards; }
+@keyframes ln28 { 0%,84% { opacity: 0 } 86%,100% { opacity: 1 } }
+.ln28 { animation: ln28 12s ease-in-out 1 forwards; }
+@keyframes ln29 { 0%,87% { opacity: 0 } 89%,100% { opacity: 1 } }
+.ln29 { animation: ln29 12s ease-in-out 1 forwards; }
+@keyframes ln30 { 0%,90% { opacity: 0 } 92%,100% { opacity: 1 } }
+.ln30 { animation: ln30 12s ease-in-out 1 forwards; }
+@keyframes ln31 { 0%,93% { opacity: 0 } 95%,100% { opacity: 1 } }
+.ln31 { animation: ln31 12s ease-in-out 1 forwards; }
+@keyframes tchip0 { 0%,24% { opacity: 0 } 26%,100% { opacity: 1 } }
+.tchip0 { animation: tchip0 12s ease-out 1 forwards; }
+@keyframes tchip1 { 0%,27% { opacity: 0 } 29%,100% { opacity: 1 } }
+.tchip1 { animation: tchip1 12s ease-out 1 forwards; }
+@keyframes tchip2 { 0%,29% { opacity: 0 } 31%,100% { opacity: 1 } }
+.tchip2 { animation: tchip2 12s ease-out 1 forwards; }
+@keyframes tchip3 { 0%,32% { opacity: 0 } 34%,100% { opacity: 1 } }
+.tchip3 { animation: tchip3 12s ease-out 1 forwards; }
+@keyframes tchip4 { 0%,34% { opacity: 0 } 36%,100% { opacity: 1 } }
+.tchip4 { animation: tchip4 12s ease-out 1 forwards; }
+@keyframes tchip5 { 0%,37% { opacity: 0 } 39%,100% { opacity: 1 } }
+.tchip5 { animation: tchip5 12s ease-out 1 forwards; }
+@keyframes tchip6 { 0%,39% { opacity: 0 } 41%,100% { opacity: 1 } }
+.tchip6 { animation: tchip6 12s ease-out 1 forwards; }
+@keyframes tchip7 { 0%,42% { opacity: 0 } 44%,100% { opacity: 1 } }
+.tchip7 { animation: tchip7 12s ease-out 1 forwards; }
+@keyframes tchip8 { 0%,44% { opacity: 0 } 46%,100% { opacity: 1 } }
+.tchip8 { animation: tchip8 12s ease-out 1 forwards; }
+@keyframes tchip9 { 0%,47% { opacity: 0 } 49%,100% { opacity: 1 } }
+.tchip9 { animation: tchip9 12s ease-out 1 forwards; }
+.skill-chip { font-family: ui-monospace, "JetBrains Mono", "SF Mono", Menlo, Consolas, monospace; }
+@media (prefers-reduced-motion: reduce) { .reveal, .cursor { animation: none !important; opacity: 1 !important; } }
+</style>
+<rect width="100%" height="100%" fill="#0a0a0b" rx="14" ry="14"/>
+<g opacity="0.5"><circle cx="24" cy="24" r="6" fill="#ff5f57"/><circle cx="44" cy="24" r="6" fill="#febc2e"/><circle cx="64" cy="24" r="6" fill="#28c840"/></g>
+<text x="400" y="28" fill="#5a5a64" font-size="11" text-anchor="middle" >~ / projects</text>
+<g class="reveal ln0"><text x="40" y="68" fill="#4ade80" font-size="14" text-anchor="start" >$</text><text x="60" y="68" fill="#e7e7ea" font-size="14" text-anchor="start" >ls ~/projects --selected</text></g>
+<g class="reveal ln2"><text x="40" y="112" fill="#5a5a64" font-size="14" text-anchor="start" >#</text><text x="62" y="112" fill="#e7e7ea" font-size="14" text-anchor="start" >Jump Probability Bot</text></g>
+<g class="reveal ln3"><text x="40" y="134" fill="#4ade80" font-size="14" text-anchor="start" >&gt;</text><text x="60" y="134" fill="#e7e7ea" font-size="14" text-anchor="start" >Market odds, Poisson goals, Monte Carlo &amp; Brier evaluation.</text></g>
+<g class="reveal ln4"><text x="40" y="156" fill="#4ade80" font-size="14" text-anchor="start" >&gt;</text><text x="60" y="156" fill="#4ade80" font-size="14" text-anchor="start" >Top 5% | 155 settled forecasts | joined with 10 matches left</text></g>
+<g class="reveal ln5"><text x="40" y="200" fill="#5a5a64" font-size="14" text-anchor="start" >#</text><text x="62" y="200" fill="#e7e7ea" font-size="14" text-anchor="start" >IMC Prosperity 4</text></g>
+<g class="reveal ln6"><text x="40" y="222" fill="#4ade80" font-size="14" text-anchor="start" >&gt;</text><text x="60" y="222" fill="#e7e7ea" font-size="14" text-anchor="start" >Order-book signals, inventory-aware market making &amp; options.</text></g>
+<g class="reveal ln7"><text x="40" y="244" fill="#4ade80" font-size="14" text-anchor="start" >&gt;</text><text x="60" y="244" fill="#4ade80" font-size="14" text-anchor="start" >238th / 18,803 teams | 3rd in Italy | peak rank 74</text></g>
+<g class="reveal ln8"><text x="40" y="288" fill="#5a5a64" font-size="14" text-anchor="start" >#</text><text x="62" y="288" fill="#e7e7ea" font-size="14" text-anchor="start" >BAINSA EMG Prosthetic Arm</text></g>
+<g class="reveal ln9"><text x="40" y="310" fill="#4ade80" font-size="14" text-anchor="start" >&gt;</text><text x="60" y="310" fill="#e7e7ea" font-size="14" text-anchor="start" >Signal processing, feature extraction &amp; classical ML.</text></g>
+<g class="reveal ln10"><text x="40" y="332" fill="#4ade80" font-size="14" text-anchor="start" >&gt;</text><text x="60" y="332" fill="#4ade80" font-size="14" text-anchor="start" >Gesture classification for prosthetic arm control</text></g>
+<g class="reveal ln11"><text x="40" y="376" fill="#5a5a64" font-size="14" text-anchor="start" >#</text><text x="62" y="376" fill="#e7e7ea" font-size="14" text-anchor="start" >Word2Vec from Scratch</text></g>
+<g class="reveal ln12"><text x="40" y="398" fill="#4ade80" font-size="14" text-anchor="start" >&gt;</text><text x="60" y="398" fill="#e7e7ea" font-size="14" text-anchor="start" >Skip-gram &amp; negative sampling, implemented in pure NumPy.</text></g>
+<g class="reveal ln13"><text x="40" y="420" fill="#4ade80" font-size="14" text-anchor="start" >&gt;</text><text x="60" y="420" fill="#4ade80" font-size="14" text-anchor="start" >Manual forward pass, gradients &amp; SGD | no autograd</text></g>
+<g class="reveal ln14"><text x="40" y="464" fill="#5a5a64" font-size="14" text-anchor="start" >#</text><text x="62" y="464" fill="#e7e7ea" font-size="14" text-anchor="start" >Pet Adoption Prediction</text></g>
+<g class="reveal ln15"><text x="40" y="486" fill="#4ade80" font-size="14" text-anchor="start" >&gt;</text><text x="60" y="486" fill="#e7e7ea" font-size="14" text-anchor="start" >Supervised classification, model comparison &amp; tuning.</text></g>
+<g class="reveal ln16"><text x="40" y="508" fill="#4ade80" font-size="14" text-anchor="start" >&gt;</text><text x="60" y="508" fill="#4ade80" font-size="14" text-anchor="start" >Stanford Pre-Collegiate ML | Random Forest: 94.2% test accuracy</text></g>
+<g class="reveal ln18"><text x="40" y="552" fill="#4ade80" font-size="14" text-anchor="start" >$</text><rect class="cursor" x="60" y="545" width="9" height="14" fill="#e7e7ea"/></g>
+</svg>
